@@ -3,7 +3,7 @@
 This goal of this project was to make a smart clock using a 64x64 led matrix and an Arduino to control it. This project main problems came from the automatic time and date setting aspect that was one of the final milestones that I wanted to implement. Otherwise it is just a regular clock digital clock that would be much cheaper to buy.
 
 ## Pre-Implementation
-The first [Video of This Implementation](https://youtu.be/CMVECezWWec)thing that needed to be done before I could start work on this was to get the LED matrix ready to be used with the Arduino. As there are 4096 leds in the 64x64 matrix power draw is way to much for the Arduino to drive. The solution to this problem was a custom USB wiring harness I made so that I could just plug it into my laptop as at peak draw it never drew more current than the USB port could provide. With that being done it was time to start coding
+The first thing that needed to be done before I could start work on this was to get the LED matrix ready to be used with the Arduino. As there are 4096 leds in the 64x64 matrix power draw is way to much for the Arduino to drive. The solution to this problem was a custom USB wiring harness I made so that I could just plug it into my laptop as at peak draw it never drew more current than the USB port could provide. With that being done it was time to start coding
 
 ## Implementation
 There were three implementations that were developed each building off the other and offering a feature that the last didn't offer. All three implementations used the Arduino Mega as it was the only Arduino board that could adequately drive the matrix as well as drive other chips or peripherals as needed.
