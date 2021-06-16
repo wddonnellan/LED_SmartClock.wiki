@@ -1,4 +1,4 @@
-# ECE 387 Final Project Wiki
+# LED Smart Clock Wiki
 ## Introduction
 This goal of this project was to make a smart clock using a 64x64 led matrix and an Arduino to control it. This project main problems came from the automatic time and date setting aspect that was one of the final milestones that I wanted to implement. Otherwise it is just a regular clock digital clock that would be much cheaper to buy.
 
